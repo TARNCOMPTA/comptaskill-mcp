@@ -8,7 +8,8 @@
   },
   "files": [
     "index.mjs",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "engines": {
     "node": ">=18"
@@ -21,6 +22,17 @@
     "expert-comptable"
   ],
   "license": "MIT",
+  "homepage": "https://comptaskill.fr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TARNCOMPTA/comptaskill-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TARNCOMPTA/comptaskill-mcp/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.10.0",
     "fflate": "^0.8.2",
